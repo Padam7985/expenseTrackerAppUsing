@@ -1,0 +1,21 @@
+﻿@model expenseTracker.Models.Expense
+
+<div class="container">
+    <h2>Add Expense</h2>
+    <form style="max-width:400px" asp-action="Create" method="post">
+        <div>
+            <label asp-for="Description" Class="form-label"></label>
+            <input  asp-for="Description" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="Amount" Class="form-label"></label>
+            <input style="align-items:center" asp-for="Amount" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="Category" Class="form-label"></label>
+            <input style="align-items:center" asp-for="Category" class="form-control" />
+        </div>
+        <br />
+        <button type="submit" class="btn btn-primary">Add Expense</button>
+    </form>
+</div>

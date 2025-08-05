@@ -1,0 +1,12 @@
+﻿using expenseTracker.Models;
+
+namespace expenseTracker.Data.Service
+{
+    public interface IExpensesService
+    {
+        Task<IEnumerable<Expense>> GetAll();
+        Task Add(Expense expense);
+        IQueryable GetChartData();
+        Task Delete(int id);
+    }
+}
